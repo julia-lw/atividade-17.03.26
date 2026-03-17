@@ -1,0 +1,7 @@
+<title>Maioridade</title>
+<h1>Teste de Maioridade</h1>
+<input type="number" [(ngModel)]="idade" placeholder="Sua idade aqui. (Ex: 15)">
+<button (click)="calcularIdade()">Enviar</button><br>
+<div *ngIf="idade > 0">
+  <p>Situação: <strong>{{ maioridade }}</strong></p>
+</div>
